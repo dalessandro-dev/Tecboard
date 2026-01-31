@@ -1,0 +1,15 @@
+.create-event-button {
+    background-color: #17D9B1;
+    color: #000000;
+    border-radius: 8px;
+    border: none;
+    width: 128px;
+    height: 35px;
+    margin: auto;
+    font-size: 16px;
+}
+
+.create-event-button:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}

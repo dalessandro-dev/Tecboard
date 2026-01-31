@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+}
+
+.theme-cards {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  align-items: start;
+}
+
+.container {
+  width: 100vw;
+  max-width: 90%;
+  margin: 10px auto 10px auto;
+}
